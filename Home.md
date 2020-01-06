@@ -1,4 +1,4 @@
-##  Digamma is a R7RS/R6RS Scheme Implementation derived from Ypsilon (fujita-y/ypsilon).
+###  Digamma is a R7RS/R6RS Scheme Implementation derived from Ypsilon (fujita-y/ypsilon).
 
 Digamma implements mostly concurrent garbage collector that achieves a remarkably short GC pause time and the best performance in parallel execution.
 Digamma virtual machine supports native thread to execute arbitrary scheme code in parallel.
